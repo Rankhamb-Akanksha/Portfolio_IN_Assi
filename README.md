@@ -23,12 +23,5 @@ View the live hosted version using GitHub Pages.
 👉 (https://rankhamb-akanksha.github.io/Portfolio_IN_Assi/
 )
 
-## 📸 Screenshots
-### Desktop View
-![Desktop](screenshots.png)
-
-### Mobile View
-![Mobile](screenshots.png)
-
 ## 📂 Repository Link
-👉 https://github.com/akanksha-rankhamb/Portfolio_IN_Assi/
+👉 https://github.com/Rankhamb-Akanksha/Portfolio_IN_Assi.git
