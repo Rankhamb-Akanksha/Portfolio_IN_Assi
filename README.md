@@ -20,14 +20,15 @@ OR
 View the live hosted version using GitHub Pages.
 
 ## 🌐 Live Demo
-👉 https://akanksha-rankhamb.github.io/resume-ui-akanksha/
+👉 (https://rankhamb-akanksha.github.io/Portfolio_IN_Assi/
+)
 
 ## 📸 Screenshots
 ### Desktop View
-![Desktop](screenshots/desktop.png)
+![Desktop](screenshots.png)
 
 ### Mobile View
-![Mobile](screenshots/mobile.png)
+![Mobile](screenshots.png)
 
 ## 📂 Repository Link
-👉 https://github.com/akanksha-rankhamb/resume-ui-akanksha
+👉 https://github.com/akanksha-rankhamb/Portfolio_IN_Assi/
